@@ -1,0 +1,37 @@
+{
+  "name": "st-play-cli",
+  "version": "1.0.0",
+  "description": "Zero-dependency headless CLI for playing and blind-playtesting SillyTavern character cards via local Edge/Chrome CDP.",
+  "type": "module",
+  "main": "st-play.mjs",
+  "bin": {
+    "st-play": "./st-play.mjs"
+  },
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/smslsz/st-play.git"
+  },
+  "homepage": "https://github.com/smslsz/st-play#readme",
+  "bugs": {
+    "url": "https://github.com/smslsz/st-play/issues"
+  },
+  "scripts": {
+    "doctor": "node st-play.mjs doctor",
+    "start": "node st-play.mjs start",
+    "status": "node st-play.mjs status",
+    "read": "node st-play.mjs read",
+    "stop": "node st-play.mjs stop"
+  },
+  "keywords": [
+    "sillytavern",
+    "cli",
+    "playtest",
+    "headless",
+    "cdp",
+    "agent"
+  ],
+  "license": "MIT"
+}
