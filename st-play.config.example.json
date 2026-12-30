@@ -1,0 +1,7 @@
+{
+  "url": "http://127.0.0.1:8000",
+  "username": "",
+  "password": "",
+  "cdpPort": 9222,
+  "timeoutMs": 180000
+}
